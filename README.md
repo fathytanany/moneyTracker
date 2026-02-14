@@ -1,4 +1,4 @@
-# BudgetFlowLite
+# moneyTracker
 
 iOS 17+ SwiftUI app for budgeting and tracking finances. Built with **MVVM**, **SwiftData**, and **Swift Charts**. No third-party dependencies.
 
@@ -9,7 +9,7 @@ iOS 17+ SwiftUI app for budgeting and tracking finances. Built with **MVVM**, **
 
 ## How to Run
 
-1. Open `BudgetFlowLite.xcodeproj` in Xcode (from the folder that contains the `.xcodeproj`).
+1. Open `MoneyTracker.xcodeproj` in Xcode (from the MoneyTracker folder).
 2. Select an iOS Simulator (e.g. iPhone 16).
 3. Press **Run** (⌘R).
 
